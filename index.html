@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday, Mitika ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Poppins:wght@300;400;500;600&family=Dancing+Script:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== LOADING SCREEN ===================== -->
+  <div id="loading-screen">
+    <div class="loading-inner">
+      <div class="loading-stars" id="loading-stars"></div>
+      <p class="loading-text">Preparing something special<span class="dots">...</span></p>
+      <div class="loading-bar-wrap"><div class="loading-bar"></div></div>
+    </div>
+  </div>
+
+  <!-- ===================== FLOATING MUSIC BUTTON ===================== -->
+  <!-- Replace music.mp3 with your own audio file path -->
+  <audio id="bg-music" loop>
+    <source src="Navjot Ahuja - Khat (Official Audio).mp3" type="audio/mpeg" />
+  </audio>
+  <button class="music-btn" id="music-btn" title="Toggle Music">
+    <span class="music-icon">🎵</span>
+    <span class="music-label">Music</span>
+  </button>
+
+  <!-- ===================== SECTION 1: HERO ===================== -->
+  <section class="hero" id="hero">
+    <canvas id="hero-canvas"></canvas>
+    <div class="hero-content">
+      <div class="hero-badge">🎂 Today is Your Day</div>
+      <h1 class="hero-title">Happy Birthday,<br /><span class="hero-bestie">Mitika</span> <span class="heart-icon">❤️</span></h1>
+      <p class="hero-sub">Some people enter our lives and quietly become one of the most important chapters.<br />Thank you for being one of mine.</p>
+      <p class="typewriter-wrap">
+        <span class="typewriter" id="typewriter"></span><span class="cursor">|</span>
+      </p>
+      <a href="#gallery" class="cta-btn" id="start-btn">
+        <span>Start The Journey</span>
+        <svg class="cta-arrow" viewBox="0 0 24 24"><path d="M12 4l-1.4 1.4L16.2 11H4v2h12.2l-5.6 5.6L12 20l8-8z"/></svg>
+      </a>
+    </div>
+    <div class="hero-scroll-hint">↓ Scroll to explore</div>
+  </section>
+
+  <!-- ===================== SECTION 2: MEMORY GALLERY ===================== -->
+  <section class="gallery-section" id="gallery">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">Captured Moments</span>
+      <h2 class="section-title">Little frames, big memories.</h2>
+      <p class="section-sub">--------------------------</p>
+    </div>
+
+    <div class="masonry-grid" id="gallery-grid">
+
+      <!-- Replace images/photo1.jpg with your own photo -->
+      <div class="gallery-item reveal" data-caption="One of my favorite memories. 📸">
+        <div class="gallery-img-wrap">
+          <img src="images/photo1.jpg" alt="Memory 1" onerror="this.src=placeholderImg(400,320,'F9D5E5','b07090')" />
+          <div class="gallery-overlay">
+            <p>One of my favorite memories. 📸</p>
+            <button class="lightbox-open" data-src="images/photo1.jpg">View</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Replace images/photo2.jpg with your own photo -->
+      <div class="gallery-item reveal" data-caption="That laugh we couldn't stop. 😂">
+        <div class="gallery-img-wrap">
+          <img src="images/photo2.jpg" alt="Memory 2" onerror="this.src=placeholderImg(400,500,'E6E6FA','8080c0')" />
+          <div class="gallery-overlay">
+            <p>That laugh we couldn't stop. 😂</p>
+            <button class="lightbox-open" data-src="images/photo2.jpg">View</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Replace images/photo3.jpg with your own photo -->
+      <div class="gallery-item reveal" data-caption="The adventures we didn't plan. 🌟">
+        <div class="gallery-img-wrap">
+          <img src="images/photo3.jpg" alt="Memory 3" onerror="this.src=placeholderImg(400,360,'FFF5E1','c0a060')" />
+          <div class="gallery-overlay">
+            <p>The adventures we didn't plan. 🌟</p>
+            <button class="lightbox-open" data-src="images/photo3.jpg">View</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Replace images/photo4.jpg with your own photo -->
+      <div class="gallery-item reveal" data-caption="This one always makes me smile. 💛">
+        <div class="gallery-img-wrap">
+          <img src="images/photo4.jpg" alt="Memory 4" onerror="this.src=placeholderImg(400,440,'F9D5E5','b07090')" />
+          <div class="gallery-overlay">
+            <p>This one always makes me smile. 💛</p>
+            <button class="lightbox-open" data-src="images/photo4.jpg">View</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Replace images/photo5.jpg with your own photo -->
+      <div class="gallery-item reveal" data-caption="A moment I'll never forget. ✨">
+        <div class="gallery-img-wrap">
+          <img src="images/IMG_3127.jpg" alt="Memory 5" onerror="this.src=placeholderImg(400,300,'E6E6FA','8080c0')" />
+          <div class="gallery-overlay">
+            <p>A moment I'll never forget. ✨</p>
+            <button class="lightbox-open" data-src="images/IMG_3127.jpg">View</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Replace images/photo6.jpg with your own photo -->
+      <div class="gallery-item reveal" data-caption="Pure happiness, captured. 🌸">
+        <div class="gallery-img-wrap">
+          <img src="images/IMG_3842.JPG.jpg" alt="Memory 6" onerror="this.src=placeholderImg(400,480,'FFF5E1','c0a060')" />
+          <div class="gallery-overlay">
+            <p>Pure happiness, captured. 🌸</p>
+            <button class="lightbox-open" data-src="images/IMG_3842.JPG.jpg">View</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Replace images/photo7.jpg with your own photo -->
+      <div class="gallery-item reveal" data-caption="Some days deserve to be remembered. 🎀">
+        <div class="gallery-img-wrap">
+          <img src="images/photo7.jpg" alt="Memory 7" onerror="this.src=placeholderImg(400,380,'F9D5E5','b07090')" />
+          <div class="gallery-overlay">
+            <p>Some days deserve to be remembered. 🎀</p>
+            <button class="lightbox-open" data-src="images/photo7.jpg">View</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Replace images/photo8.jpg with your own photo -->
+      <div class="gallery-item reveal" data-caption="Us, being us. 💜">
+        <div class="gallery-img-wrap">
+          <img src="images/photo8.jpg" alt="Memory 8" onerror="this.src=placeholderImg(400,420,'E6E6FA','8080c0')" />
+          <div class="gallery-overlay">
+            <p>Us, being us. 💜</p>
+            <button class="lightbox-open" data-src="images/photo8.jpg">View</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+      <div class="lightbox-inner">
+        <button class="lightbox-close" id="lightbox-close">✕</button>
+        <img src="" alt="Memory" id="lightbox-img" />
+        <p class="lightbox-caption" id="lightbox-caption"></p>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ===================== SECTION 3: FRIENDSHIP TIMELINE ===================== -->
+  <!-- <section class="timeline-section" id="timeline">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">Our Story</span>
+      <h2 class="section-title">The Friendship Timeline</h2>
+      <p class="section-sub">Some chapters write themselves beautifully.</p>
+    </div>
+
+    <div class="timeline">
+
+      <div class="timeline-item left reveal">
+        <div class="timeline-icon">🌟</div>
+        <div class="timeline-card">
+          <h3>The Day We Met</h3>
+          <p>Every great friendship has a beginning. This was ours — unplanned, unscripted, and somehow perfect.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item right reveal">
+        <div class="timeline-icon">💬</div>
+        <div class="timeline-card">
+          <h3>Our First Real Conversation</h3>
+          <p>That conversation where we stopped being strangers and started being something more — people who genuinely got each other.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item left reveal">
+        <div class="timeline-icon">🎉</div>
+        <div class="timeline-card">
+          <h3>The Beginning of Countless Memories</h3>
+          <p>Somewhere along the way, hanging out stopped being occasional and became something we couldn't imagine not doing.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item right reveal">
+        <div class="timeline-icon">😂</div>
+        <div class="timeline-card">
+          <h3>The Random Laughs We Still Remember</h3>
+          <p>The kind of laughs that come out of nowhere, last too long, and still make no sense to anyone but us.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item left reveal">
+        <div class="timeline-icon">🤝</div>
+        <div class="timeline-card">
+          <h3>The Difficult Days We Got Through</h3>
+          <p>Because great friendships aren't just built in good times. They're proven in the hard ones — and we showed up for each other.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item right reveal">
+        <div class="timeline-icon">🎂</div>
+        <div class="timeline-card highlight-card">
+          <h3>Today ✨</h3>
+          <p>Your birthday. Another year. Another reason to be grateful our paths crossed — and stayed crossed.</p>
+        </div>
+      </div>
+
+    </div>
+  </section> -->
+
+  <!-- ===================== SECTION 4: REASONS YOU'RE SPECIAL ===================== -->
+  <section class="reasons-section" id="reasons">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">A Few Things Worth Saying</span>
+      <h2 class="section-title">What Makes You, You</h2>
+      <p class="section-sub">Just in case no one has told you lately.</p>
+    </div>
+
+    <div class="reasons-grid">
+
+      <div class="reason-card reveal">
+        <div class="reason-icon">✨</div>
+        <h3>You make ordinary days feel memorable.</h3>
+        <p>Nothing has to be special for you to make it feel that way. That's a gift.</p>
+      </div>
+
+      <div class="reason-card reveal">
+        <div class="reason-icon">👂</div>
+        <h3>You listen when it matters.</h3>
+        <p>Really listen. Not just waiting to speak — but actually being there, fully present.</p>
+      </div>
+
+      <div class="reason-card reveal">
+        <div class="reason-icon">🌸</div>
+        <h3>You make people feel comfortable being themselves.</h3>
+        <p>Around you, there's no need to perform. That kind of ease is rare and beautiful.</p>
+      </div>
+
+      <div class="reason-card reveal">
+        <div class="reason-icon">😄</div>
+        <h3>Your laugh can improve someone's entire day.</h3>
+        <p>It's contagious, genuine, and it brightens every room it reaches.</p>
+      </div>
+
+      <div class="reason-card reveal">
+        <div class="reason-icon">💪</div>
+        <h3>You're stronger than you realize.</h3>
+        <p>You've handled things quietly that most people couldn't. Don't forget that.</p>
+      </div>
+
+      <div class="reason-card reveal">
+        <div class="reason-icon">🌟</div>
+        <h3>You leave a positive mark wherever you go.</h3>
+        <p>People remember how you made them feel. And the feeling is always warmth.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== SECTION 5: DIGITAL LETTER ===================== -->
+  <section class="letter-section" id="letter">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">From the Heart</span>
+      <h2 class="section-title">A Letter For You</h2>
+    </div>
+
+    <div class="letter-container reveal">
+      <div class="letter-paper">
+        <div class="letter-decoration top">❝</div>
+        <div class="letter-body">
+          <p>Life doesn't always give us exactly the stories we imagine, but sometimes it gives us something equally valuable: a friendship that becomes irreplaceable.</p>
+          <p>Thank you for every conversation, every laugh, every random moment, every piece of advice, and every memory we've created together.</p>
+          <p>You have brought happiness, comfort, and positivity into my life in ways you may never fully realize.</p>
+          <p>On your birthday, I simply want you to know how appreciated you are — and how grateful I am that our paths crossed.</p>
+          <p>I hope this year brings you everything you've been working for, everything you've been dreaming of, and countless reasons to smile.</p>
+          <p class="letter-sign">Happy Birthday, chinii. 🎂<br /><span>— Your keerat</span></p>
+        </div>
+        <div class="letter-decoration bottom">❞</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION 6: BIRTHDAY CAKE ===================== -->
+  <section class="cake-section" id="cake">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">Make a Wish</span>
+      <h2 class="section-title">Blow Out the Candles</h2>
+      <p class="section-sub">Click each candle to blow it out. ✨</p>
+    </div>
+
+    <div class="cake-wrap reveal">
+      <div class="cake-scene">
+
+        <!-- Candles row -->
+        <div class="candles-row" id="candles-row">
+          <div class="candle" data-index="0">
+            <div class="flame"><div class="flame-inner"></div></div>
+            <div class="smoke hidden"></div>
+            <div class="candle-body c1"></div>
+          </div>
+          <div class="candle" data-index="1">
+            <div class="flame"><div class="flame-inner"></div></div>
+            <div class="smoke hidden"></div>
+            <div class="candle-body c2"></div>
+          </div>
+          <div class="candle" data-index="2">
+            <div class="flame"><div class="flame-inner"></div></div>
+            <div class="smoke hidden"></div>
+            <div class="candle-body c3"></div>
+          </div>
+          <div class="candle" data-index="3">
+            <div class="flame"><div class="flame-inner"></div></div>
+            <div class="smoke hidden"></div>
+            <div class="candle-body c1"></div>
+          </div>
+          <div class="candle" data-index="4">
+            <div class="flame"><div class="flame-inner"></div></div>
+            <div class="smoke hidden"></div>
+            <div class="candle-body c2"></div>
+          </div>
+        </div>
+
+        <!-- Cake layers -->
+        <div class="cake-top-layer">
+          <div class="cake-frosting-drips">
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+        <div class="cake-middle-layer"></div>
+        <div class="cake-bottom-layer"></div>
+        <div class="cake-plate"></div>
+
+      </div>
+
+      <p class="cake-instruction" id="cake-instruction">Click each candle flame to blow it out 🕯️</p>
+    </div>
+
+    <!-- Wish modal -->
+    <div class="wish-modal hidden" id="wish-modal">
+      <div class="wish-modal-inner">
+        <div class="wish-confetti" id="wish-confetti"></div>
+        <div class="wish-content">
+          <div class="wish-emoji">✨</div>
+          <h3>Make a Wish</h3>
+          <p>Close your eyes, think of the most wonderful thing you want for yourself this year — and believe it's already on its way to you.</p>
+          <p class="wish-sub">Happy Birthday 🎂</p>
+          <button class="wish-close-btn" id="wish-close-btn">Thank You ❤️</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION 7: SURPRISE BUTTON ===================== -->
+  <section class="surprise-section" id="surprise">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">One Last Thing</span>
+      <h2 class="section-title">There's a Surprise Waiting</h2>
+    </div>
+    <div class="surprise-btn-wrap reveal">
+      <button class="surprise-btn" id="surprise-btn">
+        <span class="surprise-btn-glow"></span>
+        <span class="surprise-btn-text">Open Your Birthday Surprise 🎁</span>
+      </button>
+    </div>
+
+    <!-- Surprise Modal -->
+    <div class="surprise-modal hidden" id="surprise-modal">
+      <div class="surprise-backdrop" id="surprise-backdrop"></div>
+      <div class="surprise-modal-inner">
+        <button class="surprise-modal-close" id="surprise-modal-close">✕</button>
+        <div class="surprise-modal-content">
+          <div class="surprise-emoji">🎁</div>
+          <h3>For You</h3>
+          <p>You may never fully realize how much happiness, comfort, and positivity you've brought into the lives of people around you.</p>
+          <p>Thank you for being one of those rare people who make the world feel a little brighter simply by being yourself.</p>
+          <p class="surprise-sign">Happy Birthday ❤️</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION 8: CINEMATIC ENDING ===================== -->
+  <section class="ending-section" id="ending">
+    <canvas id="ending-canvas"></canvas>
+    <div class="ending-content">
+      <p class="ending-line" id="end1">No matter where life takes us...</p>
+      <p class="ending-line" id="end2">Thank you for being one of my favorite people in this world.</p>
+      <p class="ending-line" id="end3">Happy Birthday ❤️</p>
+      <p class="ending-line" id="end4">Keep Smiling Always ✨</p>
+    </div>
+  </section>
+
+  <!-- Canvas for confetti (global) -->
+  <canvas id="confetti-canvas"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
